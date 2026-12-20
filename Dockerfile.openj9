@@ -1,5 +1,5 @@
 # add the openj9 source image (https://hub.docker.com/_/ibm-semeru-runtimes)
-ARG OPENJ9_TAG="${OPENJ9_TAG:-open-17-jre-noble}"
+ARG OPENJ9_TAG="${OPENJ9_TAG:-open-25-jre-noble}"
 ARG IMAGE_TAG="${IMAGE_TAG:-24.04}"
 FROM ibm-semeru-runtimes:${OPENJ9_TAG} AS openj9
 FROM mbentley/ubuntu:${IMAGE_TAG}
